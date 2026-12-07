@@ -1,0 +1,44 @@
+regenerated,shipped,result
+n0/family_registry.csv,family_library_analyses/N0/family_registry.csv,identical
+n0/fold_eligibility.csv,family_library_analyses/N0/fold_eligibility.csv,identical
+n1/family_exclusion.csv,family_library_analyses/N1/family_exclusion.csv,mae_family: max diff 0.0083 in 8 rows; exact_match_fraction_family: max diff 0.109 in 4 rows; median_kappa_reg_family: max diff 0.0456 in 6 rows; mae_full_test_pool: max diff 0.00746 in 8 rows; mae_represented_under_current_library: max diff 0.00424 in 5 rows; tau: max diff 0.125 in 2 rows; accepted_family: max diff 6 in 6 rows; coverage_family: max diff 0.13 in 6 rows; accepted_mae_family: max diff 0.0116 in 6 rows; abstained_mae_family: max diff 0.0317 in 8 rows; accepted_err_gt_005_family: max diff 2 in 1 rows; accepted_pool: max diff 6 in 6 rows; coverage_pool: max diff 0.0984 in 6 rows; accepted_mae_pool: max diff 0.00864 in 6 rows; A_S_library: max diff 1.74e-06 in 218 rows; A_empty_library: max diff 0.00013 in 420 rows; radius_library: max diff 0.001 in 2 rows; A_S_audit122: max diff 0.000192 in 306 rows; radius_audit122: max diff 0.035 in 4 rows; coverable_residual_fraction_audit122: max diff 0.000635 in 448 rows; selected_count: max diff 1 in 2 rows; padding_count: max diff 1 in 2 rows; suite: 8 cells differ
+n1/library_masks.csv,family_library_analyses/N1/library_masks.csv,identical
+n1/family_exclusion_fixed_suite.csv,family_library_analyses/N1/family_exclusion_fixed_suite.csv,mae_family_reselected: max diff 0.0083 in 4 rows
+n1/family_exclusion_aggregate.csv,family_library_analyses/N1/family_exclusion_aggregate.csv,equal_family_mean_mae: max diff 0.00277 in 8 rows; agent_weighted_mean_mae: max diff 0.00682 in 8 rows
+n1/paired_differences.csv,family_library_analyses/N1/paired_differences.csv,mean_paired_diff: max diff 0.0083 in 8 rows; median_paired_diff: max diff 0.0158 in 4 rows
+n2/library_size.csv,family_library_analyses/N2/library_size.csv,mae_rep_median: max diff 0.000228 in 2 rows; mae_rep_p10: max diff 1.27e-05 in 2 rows; mae_rep_p90: max diff 0.00492 in 3 rows; mae_all_median: max diff 0.000695 in 4 rows; mae_all_p10: max diff 1.25e-05 in 1 rows; mae_all_p90: max diff 0.00668 in 3 rows; mae_out_median: max diff 0.00419 in 4 rows; mae_out_p10: max diff 0.00058 in 1 rows; mae_out_p90: max diff 0.00799 in 4 rows; accepted_mae_median: max diff 0.000537 in 3 rows; accepted_mae_p10: max diff 1.23e-05 in 1 rows; accepted_mae_p90: max diff 0.0115 in 3 rows; coverage_p90: max diff 0.00164 in 2 rows; A_S_within_median: max diff 9.77e-07 in 20 rows; A_S_within_p10: max diff 4.39e-07 in 20 rows; A_S_within_p90: max diff 3.69e-07 in 16 rows; radius_within_median: max diff 0.0005 in 2 rows; radius_within_p10: max diff 0.0017 in 2 rows; A_S_audit122_median: max diff 2.89e-06 in 22 rows; A_S_audit122_p10: max diff 5.58e-07 in 26 rows; A_S_audit122_p90: max diff 4.84e-07 in 26 rows; radius_audit122_median: max diff 0.003 in 2 rows; radius_audit122_p10: max diff 0.0036 in 2 rows; coverable_residual_fraction_audit122_median: max diff 1.18e-05 in 32 rows; coverable_residual_fraction_audit122_p10: max diff 2.25e-06 in 32 rows; coverable_residual_fraction_audit122_p90: max diff 1.95e-06 in 32 rows; tau_values: 2 cells differ
+n2/nearest_deployment_distance.csv,family_library_analyses/N2/nearest_deployment_distance.csv,identical
+n2/proximity_summary.csv,family_library_analyses/N2/proximity_summary.csv,identical
+n2/nearest_deployment_distance_j2folds.csv,family_library_analyses/N2/nearest_deployment_distance_j2folds.csv,identical
+n2/prop6_bound_check.csv,family_library_analyses/N2/prop6_bound_check.csv,identical
+n2/prop6_bound_summary.csv,family_library_analyses/N2/prop6_bound_summary.csv,identical
+n3/llm_attrition.csv,family_library_analyses/N3/llm_attrition.csv,identical
+n3/llm_coverage_audit.csv,family_library_analyses/N3/llm_coverage_audit.csv,identical
+n4/score_aliasing.csv,family_library_analyses/N4/score_aliasing.csv,identical
+n4/score_aliasing_examples.csv,family_library_analyses/N4/score_aliasing_examples.csv,identical
+j1/cross_selector_summary.csv,family_library_analyses/J1/cross_selector_summary.csv,mae_rep: max diff 1.73e-06 in 8 rows; mae_all: max diff 1.64e-06 in 8 rows; mae_out: max diff 2.62e-06 in 8 rows; median_kappa_reg_rep: max diff 1.3e-05 in 3 rows; A_S: max diff 9.07e-05 in 70 rows; A_empty: max diff 1.27e-05 in 84 rows; radius: max diff 6e-05 in 8 rows; coverable_residual_fraction: max diff 0.000334 in 84 rows; mae_rep_p5: max diff 3.88e-07 in 3 rows; mae_rep_median: max diff 1.59e-06 in 1 rows
+j1/bootstrap_ci.csv,family_library_analyses/J1/bootstrap_ci.csv,mae: max diff 8.93e-07 in 2 rows; mae_ci_lo: max diff 6.64e-07 in 2 rows; mae_ci_hi: max diff 5.75e-07 in 2 rows; diff_vs_rulereveal: max diff 8.93e-07 in 2 rows; diff_ci_lo: max diff 7.42e-07 in 2 rows; diff_ci_hi: max diff 5.76e-07 in 2 rows; frac_boot_diff_positive: max diff 0.0015 in 2 rows
+j1/suites.csv,family_library_analyses/J1/suites.csv,suite: 1 cells differ
+j2_multi/summary.csv,family_library_analyses/J2/multisplit_summary.csv,mae_rep_mean: max diff 1.44e-06 in 6 rows; mae_rep_sd: max diff 7.51e-07 in 6 rows; mae_rep_p5: max diff 1.7e-07 in 2 rows; mae_rep_p95: max diff 1.69e-07 in 2 rows; mae_rep_split0: max diff 1.72e-07 in 2 rows; diff_minus_rulereveal_mean: max diff 1.44e-06 in 24 rows; diff_minus_rulereveal_p5: max diff 1.25e-05 in 12 rows; diff_minus_rulereveal_p95: max diff 6.78e-06 in 11 rows; splits_rulereveal_lower: max diff 1 in 3 rows; splits_rulereveal_lowest_of_6: max diff 1 in 14 rows; splits_rulereveal_lowest_of_7: max diff 1 in 14 rows
+j2_multi/split_cells.csv,family_library_analyses/J2/multisplit_cells.csv,mae_rep: max diff 0.000144 in 204 rows; mae_all: max diff 0.000592 in 204 rows; mae_out: max diff 0.00734 in 203 rows
+j3/wrong_regime_ratios.csv,family_library_analyses/J3/wrong_regime_ratios.csv,A_S: max diff 3.36e-07 in 60 rows; own_A_S: max diff 3.36e-07 in 66 rows; ratio_vs_own: max diff 0.0421 in 21 rows
+j3/mixture_grid.csv,family_library_analyses/J3/mixture_grid.csv,suite: 4 cells differ
+j3/bank_controls.csv,family_library_analyses/J3/bank_controls.csv,A_S: max diff 0.000523 in 1214 rows; A_empty: max diff 1.27e-05 in 1224 rows; radius: max diff 0.005 in 14 rows; coverable_residual_fraction: max diff 0.00179 in 1224 rows; mae_rep_action: max diff 6.4e-05 in 68 rows; mae_all_action: max diff 5.52e-05 in 70 rows
+j4/cutoff_rule_audit.csv,family_library_analyses/J4/cutoff_rule_audit.csv,calibration_mae_paper: max diff 1.66e-06 in 6 rows
+j4/risk_coverage.csv,family_library_analyses/J4/risk_coverage.csv,identical
+j4/threshold_sensitivity.csv,family_library_analyses/J4/threshold_sensitivity.csv,identical
+j5/diagnostic_scale.csv,family_library_analyses/J5/diagnostic_scale.csv,A_empty: max diff 9.94e-06 in 1 rows; A_S8: max diff 6.72e-08 in 1 rows; F_S8: max diff 1e-05 in 1 rows; normalized_coverage_S8: max diff 2.84e-07 in 1 rows; coverable_residual_fraction_S8: max diff 2.84e-07 in 1 rows; random_B8_A_mean: max diff 1.47e-05 in 1 rows; random_B8_A_median: max diff 3.83e-06 in 1 rows; random_B8_A_p5: max diff 1.54e-06 in 1 rows; random_B8_A_p95: max diff 6.97e-06 in 1 rows
+n3_invalid/agents.csv,llm_invalid_rule/results/n3_invalid/agents.csv,identical
+n3_invalid/fresh_repeat_acceptance.csv,llm_invalid_rule/results/n3_invalid/fresh_repeat_acceptance.csv,identical
+n3_invalid/invalid_counts.csv,llm_invalid_rule/results/n3_invalid/invalid_counts.csv,identical
+n3_invalid/population.csv,llm_invalid_rule/results/n3_invalid/population.csv,identical
+n3_invalid/supplement_llm_checks.csv,llm_invalid_rule/results/n3_invalid/supplement_llm_checks.csv,identical
+n3_invalid_final/corrected_table.csv,llm_invalid_rule/results/n3_invalid_final/corrected_table.csv,identical
+n3_invalid_final/corrected_table.md,llm_invalid_rule/results/n3_invalid_final/corrected_table.md,identical
+n3_invalid_stability/cells.csv,llm_invalid_rule/results/n3_invalid_stability/cells.csv,identical
+n3_invalid_stability/configs.csv,llm_invalid_rule/results/n3_invalid_stability/configs.csv,identical
+n3_invalid_stability/group_statements.csv,llm_invalid_rule/results/n3_invalid_stability/group_statements.csv,identical
+n3_invalid_stability/original_vs_fresh_modal.csv,llm_invalid_rule/results/n3_invalid_stability/original_vs_fresh_modal.csv,identical
+n3_invalid_stability/screening_companion_consensus.csv,llm_invalid_rule/results/n3_invalid_stability/screening_companion_consensus.csv,identical
+n3_invalid_stability/screening_gate.csv,llm_invalid_rule/results/n3_invalid_stability/screening_gate.csv,identical
+n3_invalid_stability/stability_summary.csv,llm_invalid_rule/results/n3_invalid_stability/stability_summary.csv,identical

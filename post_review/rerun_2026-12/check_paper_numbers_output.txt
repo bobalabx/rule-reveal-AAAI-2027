@@ -1,0 +1,53 @@
+OK  B=8 shifted, unweighted_disagreement/RuleReveal, subset = 1.43  ->  1.43
+OK  B=8 shifted, unweighted_disagreement/RuleReveal, scheduling = 1.78  ->  1.779
+OK  B=8 shifted, random/RuleReveal, subset = 61.7  ->  61.739
+OK  B=8 shifted, random/RuleReveal, scheduling = 112.3  ->  112.251
+OK  wrong-regime penalty, subset B=8 = 1.56  ->  1.5621
+OK  wrong-regime penalty, scheduling B=16 = 2.02  ->  2.0204
+OK  subset matched/shifted suites share 3 of 8 menus (Jaccard 3/13)  ->  0.2308
+OK  scheduling suites coincide at B=4  ->  1
+OK  scheduling suites coincide at B=8  ->  1
+OK  matched scheduling B=16, unweighted leaves 0.69 times  ->  0.69
+OK  RuleReveal resolves over 99.9% of pair weight in every setting  ->  0.99928
+OK  subset represented-family action MAE = 0.0025  ->  0.00251
+OK  subset represented-family regret-vector MAE = 0.0027  ->  0.00266
+OK  subset all-agent action MAE = 0.0129  ->  0.01291
+OK  subset all-agent regret-vector MAE = 0.0102  ->  0.01024
+OK  scheduling represented-family action MAE = 0.0012  ->  0.00117
+OK  scheduling represented-family regret-vector MAE = 0.0011  ->  0.00114
+OK  scheduling all-agent action MAE = 0.0191  ->  0.01915
+OK  scheduling all-agent regret-vector MAE = 0.0134  ->  0.01345
+OK  subset eight-menu diagnostic radius = 0.101  ->  0.101
+OK  scheduling eight-menu diagnostic radius = 0.068  ->  0.068
+OK  subset shifted margin and 95% interval (x1e-3) = (1.75, 0.5, 3.09)  ->  (1.7497, 0.4973, 3.0924)
+OK  scheduling shifted margin and 95% interval (x1e-3) = (0.36, 0.002, 0.707)  ->  (0.3572, 0.0019, 0.707)
+OK  Table 2 subset latent_threshold: n=12, 0.0027, 0.0022, 0.0217 (10 random draws)  ->  (12, 0.0027, 0.0022, 0.0217, 10)
+OK  Table 2 subset linear_utility: n=44, 0.0024, 0.017, 0.0683 (10 random draws)  ->  (44, 0.0024, 0.017, 0.0683, 10)
+OK  Table 2 scheduling latent_threshold: n=9, 0.0001, 0.0001, 0.1898 (10 random draws)  ->  (9, 0.0001, 0.0001, 0.1898, 10)
+OK  Table 2 scheduling linear_utility: n=46, 0.0014, 0.0245, 0.055 (10 random draws)  ->  (46, 0.0014, 0.0245, 0.055, 10)
+OK  scheduling threshold removed: library mean 0.0608, 104 references left  ->  (0.0608, 104)
+OK  abstention accepts 1 of 9 scheduling threshold agents after removal  ->  1
+OK  subset threshold removed: 5 accepted with MAE 0.019  ->  (5, 0.0192)
+OK  unweighted lower in 3 of 4 matched family-removal comparisons  ->  3
+OK  subset median regret distance to nearest reference = 0.00045  ->  0.000450046
+OK  scheduling median regret distance to nearest reference = 8e-05  ->  8.0083e-05
+OK  subset 32-reference median MAE = 0.011  ->  0.01096
+OK  scheduling 32-reference median MAE = 0.015  ->  0.01455
+OK  Figure 2A subset in_library_family: counts {0: 34, 1: 22}, accepted 56 of 56  ->  ({0: 34, 1: 22}, 56)
+OK  Figure 2A subset outside_family: counts {2: 1, 3: 1, 6: 1, 7: 1}, accepted 2 of 4  ->  ({2: 1, 3: 1, 6: 1, 7: 1}, 2)
+OK  Figure 2A subset deployed_algorithm: counts {0: 4, 1: 4, 2: 2, 3: 5, 4: 3, 5: 3, 6: 3}, accepted 15 of 24  ->  ({0: 4, 1: 4, 2: 2, 3: 5, 4: 3, 5: 3, 6: 3}, 15)
+OK  Figure 2A subset llm: counts {0: 1, 2: 2, 4: 2, 5: 1, 6: 10, 7: 2, 8: 1}, accepted 3 of 19  ->  ({0: 1, 2: 2, 4: 2, 5: 1, 6: 10, 7: 2, 8: 1}, 3)
+OK  Figure 2A scheduling in_library_family: counts {0: 41, 1: 14}, accepted 55 of 55  ->  ({0: 41, 1: 14}, 55)
+OK  Figure 2A scheduling outside_family: counts {0: 1, 7: 1, 8: 4}, accepted 1 of 6  ->  ({0: 1, 7: 1, 8: 4}, 1)
+OK  Figure 2A scheduling deployed_algorithm: counts {1: 1, 4: 1, 6: 2, 7: 6, 8: 4}, accepted 1 of 14  ->  ({1: 1, 4: 1, 6: 2, 7: 6, 8: 4}, 1)
+OK  Figure 2 cutoff subset = 3 mismatches  ->  [0.375]
+OK  Figure 2 cutoff scheduling = 2 mismatches  ->  [0.25]
+OK  subset Spearman 0.39, AUROC 1.0  ->  (0.391, 1)
+OK  subset test agents accepted 58 of 60, MAE 0.0039  ->  (58, 60, 0.00387)
+OK  scheduling Spearman 0.33, AUROC 0.9  ->  (0.329, 0.895)
+OK  scheduling test agents accepted 56 of 61, MAE 0.0011  ->  (56, 61, 0.00115)
+OK  subset deployed_algorithm: accepted MAE 0.048, abstained 0.111  ->  (0.0476, 0.1114)
+OK  scheduling deployed_algorithm: accepted MAE 0.007, abstained 0.203  ->  (0.0075, 0.2033)
+OK  subset llm: accepted MAE 0.019, abstained 0.4  ->  (0.0194, 0.4003)
+
+51 of 51 checks OK
