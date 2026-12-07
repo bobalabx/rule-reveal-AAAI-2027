@@ -173,7 +173,12 @@ saying that the table it once held was replaced by the 28 October repeats
    `n2_proximity_j2folds.py` (it reads the split table of `j2_multisplit.py`
    and the distances of `n2_size_proximity.py`) and `prop6_bound_check.py`
    (with one argument; its optional second argument compares with a folder
-   that is not shipped); `n3_n4.py`; `j3_bank_mixture.py`; `j4_j5.py`.
+   that is not shipped); `n3_n4.py`, then `n3_attrition.py` (it rewrites
+   `results/n3/llm_attrition.csv` with the screening columns of the shipped
+   `N3/llm_attrition.csv`); `j3_bank_mixture.py`; `j4_j5.py`. The split
+   tables of `j2_multisplit.py` are written as `results/j2_multi/summary.csv`
+   and `split_cells.csv` and are shipped as `J2/multisplit_summary.csv` and
+   `multisplit_cells.csv`.
 5. Language-model correction: run, in order, `n3_invalid_correction.py`,
    `n3_supplement_llm_checks.py`, `n3_invalid_stability.py`,
    `n3_invalid_screening.py <root> <root>/data/04_llm_derived/llm_repetitions.csv`
@@ -268,6 +273,22 @@ that the rerun did not execute); and 66 of the 75 selector result files (six
 of the others are reports that embed timestamps, paths or input checksums,
 two are figure files, and `reproduction_check.csv` was not regenerated). No
 regenerated table differed from the shipped one.
+
+A second rerun on another x86-64 Linux machine (December 2026, Python 3.14.0
+with the pinned packages) broke some scheduling ties differently again: core
+payload `f143f877...`, tie structure `d491509b...`, with the same tie counts.
+Following steps 1 to 5 there, every subset-selection result was identical to
+the shipped one, and so were the regret-based files
+(`N2/nearest_deployment_distance.csv`, `N2/proximity_summary.csv`, the
+proximity-bound check, `N4/`) and all 14 files of `llm_invalid_rule/results/`.
+`J1` agreed with the shipped tables to within 2e-6, so every value of the
+selector tables printed in the paper and the supplement rounds to the same
+number, and the bootstrap counts were identical. The differences were in
+scheduling action signatures. The largest are in leave-one-family-out with the
+linear-utility family removed in scheduling: the removed-family error was
+0.056 instead of 0.055 under matched deployment and 0.041 instead of 0.032
+under shifted deployment, and the fixed-suite comparison held in five rather
+than seven of the eight cells.
 
 ## Figures
 
