@@ -288,7 +288,9 @@ scheduling action signatures. The largest are in leave-one-family-out with the
 linear-utility family removed in scheduling: the removed-family error was
 0.056 instead of 0.055 under matched deployment and 0.041 instead of 0.032
 under shifted deployment, and the fixed-suite comparison held in five rather
-than seven of the eight cells.
+than seven of the eight cells. `rerun_2026-12/` holds the comparison of every
+file, the scripts that made it, and a check of the numbers printed in the
+paper against the shipped files.
 
 ## Figures
 
