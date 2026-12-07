@@ -314,23 +314,35 @@ tie structure ever change scientifically
 </details>
 
 <details>
-<summary><b>Platforms.</b> The expected checksums were recorded on Apple silicon; on x86-64 two of them differ. Windows needs WSL.</summary>
+<summary><b>Platforms.</b> The expected checksums were recorded on Apple silicon; on other machines two of them can differ. Windows needs WSL.</summary>
 
 <br>
 
 The expected checksums in `EXPECTED_RESULTS.json` and the "current default"
 values above were recorded on Apple silicon (macOS). A few exact ties between
 equally good scheduling actions are decided by the machine's floating-point
-library, so on x86-64 the regenerated core-matrix payload checksum
-(`c60e3522...`) and tie-structure checksum (`f72e9741...`) differ from the
-expected ones, `REPRODUCIBILITY.md` section 6 ends with exit code 3, and
-bundle 07 declines to apply the historical witness, exactly as that section
-describes for changed inputs. Tie counts, the deployed-algorithm and
-language-model payloads, regret, and everything computed from regret are the
-same on both. On x86-64 the regenerated default gives 2.02 for the scheduling
-wrong-regime ratio, the paper's value. `post_review/README.md` ("Platform
-differences in exact ties") gives the measured effect on the selector
-comparison.
+library, so they can be broken differently on another machine, including
+between two x86-64 machines. When that happens, the regenerated core-matrix
+payload checksum and tie-structure checksum differ from the expected ones,
+`REPRODUCIBILITY.md` section 6 ends with exit code 3, and bundle 07 declines
+to apply the historical witness, exactly as that section describes for
+changed inputs. Tie counts, the deployed-algorithm and language-model
+payloads, regret, and everything computed from regret alone stay the same.
+
+The builds measured so far:
+
+| Build | Core payload | Tie structure | Three tie-sensitive values |
+| :-- | :-- | :-- | :-- |
+| Apple silicon (expected values) | `27f2f4c2...` | `e1fb7969...` | 2.09 / 113.5 / 53.7 to 237.5 |
+| x86-64 Linux, used for `post_review/` | `c60e3522...` | `f72e9741...` | 2.02 / 112.3 / 53.2 to 233.8 |
+| x86-64 Linux, December 2026 rerun | `f143f877...` | `d491509b...` | 2.06 / 111.9 / 53.0 to 233.4 |
+
+On every build, bundle 05 reports the same ledger (143 verified, 3 not
+verified, 6 not recomputable, 5 withdrawn), and the three rows not verified
+are these tie-sensitive values. The paper prints the historical-witness
+values (2.02 / 112.3 / 53.2 to 233.8). `post_review/README.md` ("Platform
+differences in exact ties") gives the measured effect on the post-review
+analyses.
 
 Windows is not supported natively (the pipeline uses the POSIX-only modules
 `fcntl` and `resource`); use macOS, Linux or WSL. The Git repository also
